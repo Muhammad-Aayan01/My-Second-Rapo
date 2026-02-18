@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brands | Red Cards Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/logo.png" type="image/png">
+</head>
+
+<body class="brand-page">
+  
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand logo" href="index.html">
+          <img src="img/logoo2-removebg-preview.png" alt="Logo">
+          <span class="logo-text">RED CARDS <b>LIMITED</b></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto nav-links">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="brand.html" class="nav-link active">Brands</a></li>
+            <li class="nav-item"><a href="occasions.html" class="nav-link">Occasions</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="brands-page">
+    <div class="pen">
+      <h1>Premium Brand Collections</h1>
+      <p>
+        Discover curated greeting cards from world-renowned brands,
+        each bringing unique artistry and emotion to every occasion.
+      </p>
+      
+      <a href="#brands-container" class="brand-btn" onclick="smoothScrollToBrands(event)">
+        Explore More Brands
+      </a>
+    </div>
+
+    <!-- MAIN CONTAINER (IMPORTANT: id added) -->
+    <div class="brands-container" id="brands-container">
+
+
+      
+      <div class="brand-main-card" data-brand="archies">
+        <div class="brand-header">
+          <img src="img/ARCHIES LOGO.png" alt="Archies" class="brand-logo">
+          <div class="brand-info">
+            <h2>Archies</h2>
+            <p>Celebrating life's beautiful moments since 1979</p>
+          </div>
+          <div class="expand-icon">
+            <span class="icon-plus">+</span>
+            <span class="icon-minus">−</span>
+          </div>
+        </div>
+        <div class="brand-subcards">
+          <div class="subcards-grid">
+            <div class="subcard">
+              <img src="img/Elegant Birthday.jpg" alt="Birthday">
+              <h4>Birthday Wishes</h4>
+              <p>Vibrant celebrations for every age</p>
+              <span class="price">$4.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Wedding.jpg" alt="Wedding">
+              <h4>Wedding Bliss</h4>
+              <p>Elegant cards for special unions</p>
+              <span class="price">$6.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Anniversary.jpg" alt="Anniversary">
+              <h4>Anniversary Love</h4>
+              <p>Timeless expressions of commitment</p>
+              <span class="price">$5.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Congratulations.jpg" alt="Congratulations">
+              <h4>Congratulations</h4>
+              <p>Celebrate achievements and milestones</p>
+              <span class="price">$3.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Thank You.jpg" alt="Thank You">
+              <h4>Gratitude</h4>
+              <p>Heartfelt appreciation cards</p>
+              <span class="price">$3.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Invitations.webp" alt="Invitation">
+              <h4>Invitations</h4>
+              <p>Beautiful invites for every event</p>
+              <span class="price">$7.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Sympathy.jpg" alt="Sympathy">
+              <h4>Sympathy</h4>
+              <p>Comforting words in difficult times</p>
+              <span class="price">$4.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Love.jpg" alt="Love">
+              <h4>Love & Romance</h4>
+              <p>Passionate expressions of the heart</p>
+              <span class="price">$5.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Elegant Holidays.jpg" alt="Holiday">
+              <h4>Holiday Cheer</h4>
+              <p>Festive greetings for all seasons</p>
+              <span class="price">$4.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="brand-main-card" data-brand="hallmark">
+        <div class="brand-header">
+          <img src="img/Hallmark Logo.png" alt="Hallmark" class="brand-logo">
+          <div class="brand-info">
+            <h2>Hallmark</h2>
+            <p>Premium quality cards for meaningful connections</p>
+          </div>
+          <div class="expand-icon">
+            <span class="icon-plus">+</span>
+            <span class="icon-minus">−</span>
+          </div>
+        </div>
+        <div class="brand-subcards">
+          <div class="subcards-grid">
+            <div class="subcard">
+              <img src="img/Hi Birthday.jpg" alt="Premium Birthday">
+              <h4>Luxury Birthday</h4>
+              <p>Premium designs for special celebrations</p>
+              <span class="price">$8.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Wedding.jpg" alt="Premium Wedding">
+              <h4>Signature Wedding</h4>
+              <p>Exquisite wedding collections</p>
+              <span class="price">$12.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Anniversary.jpg" alt="Premium Anniversary">
+              <h4>Anniversary Elite</h4>
+              <p>Sophisticated anniversary cards</p>
+              <span class="price">$9.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Congratulations.jpg" alt="Premium Congratulations">
+              <h4>Achievement Awards</h4>
+              <p>Prestigious congratulatory cards</p>
+              <span class="price">$7.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Thank You.jpg" alt="Premium Thank You">
+              <h4>Appreciation Premium</h4>
+              <p>High-end gratitude expressions</p>
+              <span class="price">$6.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Invitation.webp" alt="Premium Invitation">
+              <h4>Elite Invitations</h4>
+              <p>Luxury event invitations</p>
+              <span class="price">$14.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Sympathy.jpg" alt="Premium Sympathy">
+              <h4>Comfort Premium</h4>
+              <p>Elegant sympathy cards</p>
+              <span class="price">$7.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Love.jpg" alt="Premium Love">
+              <h4>Romance Deluxe</h4>
+              <p>Luxurious love expressions</p>
+              <span class="price">$9.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Hi Holiday.jpg" alt="Premium Seasonal">
+              <h4>Seasonal Signature</h4>
+              <p>Premium holiday collections</p>
+              <span class="price">$8.49</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="brand-main-card" data-brand="evercard">
+        <div class="brand-header">
+          <img src="img/every logo.png" alt="EverCard" class="brand-logo">
+          <div class="brand-info">
+            <h2>EverCard</h2>
+            <p>Modern minimalism for contemporary expressions</p>
+          </div>
+          <div class="expand-icon">
+            <span class="icon-plus">+</span>
+            <span class="icon-minus">−</span>
+          </div>
+        </div>
+        <div class="brand-subcards">
+          <div class="subcards-grid">
+            <div class="subcard">
+              <img src="img/Minimal Birthaday.png" alt="Modern Birthday">
+              <h4>Minimal Birthday</h4>
+              <p>Clean, contemporary birthday designs</p>
+              <span class="price">$5.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Union.png" alt="Modern Wedding">
+              <h4>Modern Union</h4>
+              <p>Sleek wedding card designs</p>
+              <span class="price">$9.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Anniversary.png" alt="Modern Anniversary">
+              <h4>Contemporary Love</h4>
+              <p>Modern anniversary expressions</p>
+              <span class="price">$7.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Congratulations.jpg" alt="Modern Congratulations">
+              <h4>Success Modern</h4>
+              <p>Stylish achievement cards</p>
+              <span class="price">$5.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Thank You.jpg" alt="Modern Thank You">
+              <h4>Simple Gratitude</h4>
+              <p>Minimal thank you designs</p>
+              <span class="price">$4.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Invitations.jpg" alt="Modern Invitation">
+              <h4>Clean Invites</h4>
+              <p>Modern invitation styles</p>
+              <span class="price">$10.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Sympthy.jpg" alt="Modern Sympathy">
+              <h4>Gentle Comfort</h4>
+              <p>Subtle sympathy expressions</p>
+              <span class="price">$5.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Love.jpg" alt="Modern Love">
+              <h4>Urban Romance</h4>
+              <p>Contemporary love cards</p>
+              <span class="price">$7.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Modern Holiday.jpg" alt="Modern Seasonal">
+              <h4>Minimal Seasons</h4>
+              <p>Modern holiday greetings</p>
+              <span class="price">$6.49</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="brand-main-card" data-brand="veloura">
+        <div class="brand-header">
+          <img src="img/Valoura logo.png" alt="Veloura Cards" class="brand-logo">
+          <div class="brand-info">
+            <h2>Veloura Cards</h2>
+            <p>Elegant handcrafted designs for unforgettable moments</p>
+          </div>
+          <div class="expand-icon">
+            <span class="icon-plus">+</span>
+            <span class="icon-minus">−</span>
+          </div>
+        </div>
+        <div class="brand-subcards">
+          <div class="subcards-grid">
+            <div class="subcard">
+              <img src="img/Gold Birthday.jpg" alt="Birthday Luxe">
+              <h4>Birthday Luxery</h4>
+              <p>Premium birthday cards with artistic textures and gold accents.</p>
+              <span class="price">$6.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Wedding.jpg" alt="Wedding Elegance">
+              <h4>Wedding Elegance</h4>
+              <p>Romantic handcrafted wedding cards designed for timeless love.</p>
+              <span class="price">$11.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Happy Anniversary.jpg" alt="Anniversary Grace">
+              <h4>Anniversary Grace</h4>
+              <p>Celebrate lasting bonds with soft tones and refined typography.</p>
+              <span class="price">$8.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Congratulations.jpg" alt="Achievement Spark">
+              <h4>Achievement Spark</h4>
+              <p>Modern congratulation cards featuring bold celebratory elements.</p>
+              <span class="price">$5.99</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Thank You.jpg" alt="Grateful Notes">
+              <h4>Grateful Notes</h4>
+              <p>Minimal thank-you cards expressing warmth and appreciation.</p>
+              <span class="price">$4.79</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Invitations.jpg" alt="Event Invitations">
+              <h4>Event Invitations</h4>
+              <p>Stylish invitation cards crafted for memorable celebrations.</p>
+              <span class="price">$12.49</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Sympathy.jpg" alt="Comfort Expressions">
+              <h4>Comfort Expressions</h4>
+              <p>Soft-toned sympathy cards delivering heartfelt compassion.</p>
+              <span class="price">$6.29</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold I Love You.jpg" alt="Romantic Art">
+              <h4>Romantic Art</h4>
+              <p>Elegant love cards blending poetry and visual artistry.</p>
+              <span class="price">$7.59</span>
+            </div>
+            <div class="subcard">
+              <img src="img/Gold Holidays.jpg" alt="Seasonal Collection">
+              <h4>Seasonal Collection</h4>
+              <p>Festive greeting cards inspired by changing celebrations.</p>
+              <span class="price">$6.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Red Cards Limited</h3>
+        <p>Bringing people closer, one card at a time.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.twitter.com"><i class="fab fa-twitter"></i></a>
+          <a href=" https://www.whatsapp.com"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="brand.html">Brands</a></li>
+          <li><a href="occasions.html">Occasions</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Shop #45, Dolmen Mall, Karachi</p>
+        <p>info@redcardslimited.pk</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Red Cards Limited.</p>
+    </div>
+  </footer>
+
+
+  
+  <div class="modal-overlay" id="orderModal">
+    <div class="card-modal">
+      <div class="close-modal" onclick="closeOrderModal()">&times;</div>
+      <div class="modal-content">
+        <div class="modal-left">
+          <img src="" alt="Card Image" id="modalImage">
+        </div>
+        <div class="modal-right">
+          <h2 id="modalTitle">Card Title</h2>
+          <span class="modal-price" id="modalPrice">$0.00</span>
+
+          <div class="modal-description">
+            <p>Premium quality greeting card for your special moments.</p>
+            <ul>
+              <li>High-quality paper stock</li>
+              <li>Includes matching envelope</li>
+              <li>Blank inside for your message</li>
+            </ul>
+          </div>
+
+          <form id="orderForm" onsubmit="handleOrderSubmit(event)">
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="orderName" required placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="orderPhone" required placeholder="Enter your phone number">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Quantity</label>
+              <input type="number" class="form-control" id="orderQuantity" min="1" value="1" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Place Order Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="modal-overlay" id="successModal">
+    <div class="confirmation-content">
+      <div style="font-size: 3rem; color: #28a745; margin-bottom: 20px;">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3>Order Placed Successfully!</h3>
+      <p>Thank you for your order. We will contact you shortly for confirmation.</p>
+      <button class="btn btn-primary" onclick="closeSuccessModal()">Continue Shopping</button>
+    </div>
+  </div>
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="js/script.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+
+</body>
+
+</html>

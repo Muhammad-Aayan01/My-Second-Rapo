@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Red Cards Limited</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" href="img/logo.png" type="image/png">
+</head>
+
+<body class="contact-page">
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand logo" href="index.html">
+                    <img src="img/logoo2-removebg-preview.png" alt="Logo">
+                    <span class="logo-text">RED CARDS <b>LIMITED</b></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto nav-links">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="brand.html" class="nav-link">Brands</a></li>
+                        <li class="nav-item"><a href="occasions.html" class="nav-link">Occasions</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up" data-aos-duration="1000">Contact Us</h1>
+            <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <div class="contact-info" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                    <div class="info-card">
+                        <div class="icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="icon-content">
+                            <h3>Visit Our Store</h3>
+                            <p>Shop #45, Ground Floor, Dolmen Mall,<br>Tariq Road, Karachi 75500</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="icon-content">
+                            <h3>Get in Touch</h3>
+                            <p><strong>Phone:</strong> <a href="tel:+922134567890"
+                                    style="color: var(--primary-red); text-decoration: none; font-weight: 600;">+92 21
+                                    3456 7890</a><br>
+                                <strong>Email:</strong> <a href="mailto:info@redcardslimited.pk"
+                                    style="color: var(--primary-red); text-decoration: none; font-weight: 600;">info@redcardslimited.pk</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="icon-content">
+                            <h3>Opening Hours</h3>
+                            <p>Mon - Sun: 11:00 AM - 10:00 PM<br>Friday: 3:00 PM - 10:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="icon-content">
+                            <h3>Email Us</h3>
+                            <p>For general inquiries:<br>
+                                <a href="mailto:info@redcardslimited.pk"
+                                    style="color: var(--primary-red); text-decoration: none; font-weight: 600;">info@redcardslimited.pk</a>
+                            </p>
+                            <p style="margin-top: 10px;">For bulk orders:<br>
+                                <a href="mailto:orders@redcardslimited.pk"
+                                    style="color: var(--primary-red); text-decoration: none; font-weight: 600;">orders@redcardslimited.pk</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="contact-form-wrapper" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" class="form-control" placeholder="How can we help?"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+        <div class="container">
+            <div class="section-title">
+                <h2>Find Us in Karachi</h2>
+                <p>Visit our store at Dolmen Mall, Tariq Road</p>
+            </div>
+            <div style="width: 100%; height: 450px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14477.4335986425!2d67.058364!3d24.861463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e06651d4bbf%3A0x2593e74fd5265a6!2sDolmen%20Mall%2C%20Tariq%20Road%2C%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1234567890"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="color: #666; font-size: 1.1rem;">
+                    <strong>Shop #45, Ground Floor, Dolmen Mall</strong><br>
+                    Tariq Road, Karachi, Pakistan 75500
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Red Cards Limited</h3>
+                <p>Bringing people closer, one card at a time.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.twitter.com"><i class="fab fa-twitter"></i></a>
+                    <a href=" https://www.whatsapp.com"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="brand.html">Brands</a></li>
+                    <li><a href="occasions.html">Occasions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Shop #45, Dolmen Mall, Karachi</p>
+                <p>info@redcardslimited.pk</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Red Cards Limited.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', function () {
+            const contactForm = document.getElementById('contactForm');
+            const successPopup = document.getElementById('successPopup');
+
+            
+            contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                // Validate form
+                if (!name || !email || !message) {
+                    alert('Please fill in all fields');
+                    return;
+                }
+
+                // Create popup using DOM
+                const popup = document.createElement('div');
+                popup.className = 'success-popup';
+                popup.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: rgba(0, 0, 0, 0.8);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 10000;
+                    backdrop-filter: blur(10px);
+                `;
+
+                popup.innerHTML = `
+                    <div class="popup-content" style="
+                        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+                        padding: 40px;
+                        border-radius: 20px;
+                        text-align: center;
+                        max-width: 400px;
+                        width: 90%;
+                        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+                        border: 2px solid transparent;
+                        background-clip: padding-box;
+                        position: relative;
+                        animation: popupSlideIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+                    ">
+                        <div class="popup-icon" style="
+                            width: 80px;
+                            height: 80px;
+                            background: linear-gradient(135deg, #c11f1f, #d4af37);
+                            border-radius: 50%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            margin: 0 auto 20px;
+                            animation: iconPulse 2s infinite;
+                        ">
+                            <i class="fas fa-check-circle" style="font-size: 2.5rem; color: white;"></i>
+                        </div>
+                        <h3 style="color: #0a1f44; font-size: 1.8rem; font-weight: 700; margin-bottom: 15px; font-family: 'Playfair Display', serif;">Message Sent Successfully!</h3>
+                        <p style="color: #666; font-size: 1.1rem; margin-bottom: 25px; line-height: 1.6;">Thank you for contacting us. We'll get back to you soon.</p>
+                        <button onclick="this.closest('.success-popup').remove()" class="btn btn-popup" style="
+                            background: linear-gradient(135deg, #c11f1f, #d4af37);
+                            color: white;
+                            border: none;
+                            padding: 12px 30px;
+                            border-radius: 25px;
+                            font-weight: 600;
+                            cursor: pointer;
+                            transition: all 0.3s ease;
+                            font-size: 1rem;
+                        ">OK</button>
+                    </div>
+                `;
+
+                
+                document.body.appendChild(popup);
+                document.body.style.overflow = 'hidden';
+
+                
+                contactForm.reset();
+            });
+        });
+
+        
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+
+</html>
